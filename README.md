@@ -1,5 +1,7 @@
 # Telemetry Audit
 
+> **Get the build:** [`TelemetryAudit-1.0.0.zip`](../../releases/latest) — unzip and double-click, no install.
+
 **See exactly what Windows is phoning home — and turn it off with two clicks.** Telemetry Audit scans the registry, services, and scheduled tasks that Windows uses to collect your usage data, then lets you disable the ones you don't want.
 
 No installer, no bloat, no telemetry of its own. One small WinForms exe, .NET Framework 4.8.
